@@ -1,0 +1,75 @@
+
+# ==============================
+# Python Cache Files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Virtual Environments
+# ==============================
+Environment/
+venv/
+.venv/
+env/
+
+# ==============================
+# Environment Variables / API Keys
+# ==============================
+.env
+.env.*
+!.env.example
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Secret and certificate files
+*.pem
+*.key
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE / VS Code
+# ==============================
+.idea/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Generated Vector Databases
+# ==============================
+faiss_index/
+restaurant_faiss/
+chroma_db/
+vector_store/
+vectorstore/
+
+# ==============================
+# Python Testing
+# ==============================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Build Files
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Operating System Files
+# ==============================
+.DS_Store
+Thumbs.db
